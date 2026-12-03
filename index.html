@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>냉장고 구조대</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">FOOD RESCUE PROJECT</p>
+      <h1>🧊 냉장고 구조대</h1>
+      <p class="subtitle">유통기한이 지나기 전에 음식을 구조해요!</p>
+    </div>
+    <button id="notice-button" class="notice-button" type="button">오늘의 알림</button>
+  </header>
+
+  <main>
+    <section class="add-section">
+      <h2>새 음식 등록하기</h2>
+      <div class="form-fields">
+        <div class="field">
+          <label for="food-name">음식 이름</label>
+          <input id="food-name" type="text" placeholder="예: 우유">
+        </div>
+
+        <div class="field">
+          <label for="expiry-date">유통기한</label>
+          <input id="expiry-date" type="date">
+        </div>
+
+        <div class="field">
+          <label>AI 분류 아이콘</label>
+          <div class="ai-result" id="ai-result">음식 이름을 입력하면 AI가 골라요</div>
+        </div>
+
+        <button id="add-button" class="add-button" type="button">+ 냉장고에 추가</button>
+      </div>
+    </section>
+
+    <div class="content-columns">
+      <section class="fridge-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MY FRIDGE</p>
+            <h2>우리 집 냉장고</h2>
+          </div>
+          <span id="item-count" class="item-count">0개 보관 중</span>
+        </div>
+
+        <div class="fridge">
+          <div class="fridge-door">
+            <p id="fridge-empty-note">등록한 음식이 여기에 보여요.</p>
+            <div id="fridge-items" class="fridge-items"></div>
+            <div class="fridge-handle"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="list-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FOOD LIST</p>
+            <h2>음식 목록</h2>
+          </div>
+          <span class="sort-label">유통기한순</span>
+        </div>
+
+        <p id="empty-list" class="empty-list">아직 등록한 음식이 없어요.<br>왼쪽에서 음식을 등록해 주세요.</p>
+        <div id="food-list" class="food-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>음식 하나를 아끼면, 낭비도 하나 줄어요 🌱</footer>
+
+  <!-- 화면에 있는 요소를 모두 읽은 뒤 JavaScript 파일을 실행합니다. -->
+  <script src="api-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

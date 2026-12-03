@@ -1,0 +1,268 @@
+/* 페이지 전체에 적용할 기본 모양 */
+body {
+  margin: 0;
+  padding: 30px;
+  color: #263a30;
+  background-color: #f4f7f2;
+  font-family: Arial, "Malgun Gothic", sans-serif;
+}
+
+.site-header,
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header,
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.site-header {
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  margin-bottom: 5px;
+  color: #6b8d78;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #75827b;
+}
+
+button {
+  font-family: inherit;
+}
+
+.notice-button,
+.add-button {
+  border: 0;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.notice-button {
+  padding: 12px 18px;
+  color: #496b55;
+  background-color: #e4eee5;
+}
+
+.add-section,
+.fridge-section,
+.list-section {
+  padding: 22px;
+  border: 1px solid #e1e9e1;
+  border-radius: 16px;
+  background-color: white;
+}
+
+.add-section h2 {
+  margin-bottom: 16px;
+}
+
+.form-fields {
+  display: flex;
+  align-items: end;
+}
+
+.field {
+  flex: 1;
+  margin-right: 12px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  color: #53645a;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.field input,
+.field select,
+.ai-result {
+  display: flex;
+  width: 100%;
+  height: 42px;
+  align-items: center;
+  padding: 0 10px;
+  border: 1px solid #dce4dc;
+  border-radius: 8px;
+  color: #33443a;
+  background-color: white;
+  font-size: 14px;
+}
+
+.ai-result {
+  color: #688070;
+  background-color: #f5f8f5;
+}
+
+.add-button {
+  height: 42px;
+  padding: 0 15px;
+  color: white;
+  background-color: #4c8060;
+}
+
+.content-columns {
+  display: flex;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+.fridge-section {
+  flex: 1.4;
+  margin-right: 18px;
+}
+
+.list-section {
+  flex: 1;
+}
+
+.item-count,
+.sort-label {
+  padding: 7px 10px;
+  border-radius: 18px;
+  color: #688070;
+  background-color: #eef4ee;
+  font-size: 12px;
+}
+
+.fridge {
+  height: 370px;
+  margin: 22px auto 0;
+  padding: 12px;
+  border: 3px solid #d8e3dd;
+  border-radius: 20px;
+  background-color: #edf3ef;
+}
+
+.fridge-door {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  border: 1px solid #dce6e0;
+  border-radius: 12px;
+  background-color: #fbfdfb;
+}
+
+#fridge-empty-note {
+  width: 100%;
+  color: #93a49a;
+  text-align: center;
+}
+
+.fridge-items {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.fridge-handle {
+  width: 7px;
+  height: 90px;
+  margin-right: 12px;
+  margin-left: 5px;
+  border-radius: 5px;
+  background-color: #b9c9bf;
+}
+
+.fridge-food {
+  width: 70px;
+  height: 60px;
+  margin: 5px;
+  border: 1px solid #e2ebe4;
+  border-radius: 10px;
+  color: #33443a;
+  background-color: #f5f8f5;
+  font-size: 13px;
+}
+
+.fridge-food:hover,
+.food-row:hover {
+  background-color: #eaf3eb;
+}
+
+.empty-list {
+  margin-top: 30px;
+  color: #87938b;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.food-list {
+  margin-top: 18px;
+}
+
+.food-row {
+  display: block;
+  width: 100%;
+  margin-bottom: 9px;
+  padding: 12px;
+  border: 1px solid #e7ece7;
+  border-radius: 10px;
+  color: #34473b;
+  background-color: #fbfcfa;
+  font-size: 14px;
+  text-align: left;
+}
+
+footer {
+  margin-top: 24px;
+  color: #89968d;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .site-header,
+  .form-fields,
+  .content-columns {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .notice-button {
+    align-self: flex-start;
+    margin-top: 12px;
+  }
+
+  .field {
+    margin-right: 0;
+    margin-bottom: 12px;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+
+  .fridge-section {
+    margin-right: 0;
+    margin-bottom: 16px;
+  }
+}
